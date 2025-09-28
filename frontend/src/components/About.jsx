@@ -8,8 +8,16 @@ const About = () => {
   const { personal, education, certifications } = portfolioData;
 
   return (
-    <section id="about" className="py-20 bg-gray-800/50">
-      <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+    <section id="about" className="py-20 bg-gray-800/50 relative overflow-hidden">
+      {/* Cosmic background elements */}
+      <div className="absolute inset-0">
+        <div className="absolute top-10 right-10 w-1 h-1 bg-cyan-300 rounded-full animate-twinkle delay-100"></div>
+        <div className="absolute bottom-20 left-20 w-0.5 h-0.5 bg-purple-300 rounded-full animate-twinkle delay-700"></div>
+        <div className="absolute top-1/2 right-1/4 w-0.5 h-0.5 bg-blue-300 rounded-full animate-twinkle delay-400"></div>
+        <div className="absolute top-16 left-1/3 w-2 h-2 bg-gradient-to-r from-indigo-400/20 to-purple-400/20 rounded-full animate-float delay-1500"></div>
+      </div>
+      
+      <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="text-center mb-16">
           <h2 className="text-3xl sm:text-4xl font-bold mb-4">
             <span className="bg-gradient-to-r from-blue-400 to-purple-400 bg-clip-text text-transparent">
