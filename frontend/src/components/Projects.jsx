@@ -9,8 +9,18 @@ const Projects = () => {
   const { projects } = portfolioData;
 
   return (
-    <section id="projects" className="py-20 bg-gray-900">
-      <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+    <section id="projects" className="py-20 bg-gray-900 relative overflow-hidden">
+      {/* Enhanced cosmic background */}
+      <div className="absolute inset-0">
+        <div className="absolute top-16 left-16 w-1 h-1 bg-cyan-200 rounded-full animate-twinkle delay-200"></div>
+        <div className="absolute top-32 right-32 w-0.5 h-0.5 bg-violet-200 rounded-full animate-twinkle delay-800"></div>
+        <div className="absolute bottom-24 left-1/4 w-0.5 h-0.5 bg-blue-200 rounded-full animate-twinkle delay-600"></div>
+        <div className="absolute bottom-40 right-20 w-1 h-1 bg-indigo-200 rounded-full animate-twinkle delay-300"></div>
+        <div className="absolute top-1/3 left-1/6 w-3 h-3 bg-gradient-to-r from-blue-400/15 to-cyan-400/15 rounded-full animate-float delay-2500"></div>
+        <div className="absolute bottom-1/4 right-1/5 w-2 h-2 bg-gradient-to-r from-purple-400/20 to-pink-400/20 rounded-full animate-float delay-3000"></div>
+      </div>
+      
+      <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="text-center mb-16">
           <h2 className="text-3xl sm:text-4xl font-bold mb-4">
             <span className="bg-gradient-to-r from-blue-400 to-purple-400 bg-clip-text text-transparent">
