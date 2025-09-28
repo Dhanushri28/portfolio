@@ -36,12 +36,24 @@ const Skills = () => {
 
   return (
     <section id="skills" className="py-20 bg-gray-800/50 relative overflow-hidden">
-      {/* Cosmic background for skills */}
+      {/* Galaxy Skills Backdrop */}
       <div className="absolute inset-0">
-        <div className="absolute top-12 right-12 w-0.5 h-0.5 bg-sky-300 rounded-full animate-twinkle delay-150"></div>
-        <div className="absolute bottom-16 left-24 w-1 h-1 bg-purple-300 rounded-full animate-twinkle delay-750"></div>
-        <div className="absolute top-1/4 left-1/5 w-1.5 h-1.5 bg-gradient-to-r from-cyan-400/25 to-blue-400/25 rounded-full animate-float delay-2000"></div>
-        <div className="absolute bottom-1/3 right-1/6 w-2 h-2 bg-gradient-to-r from-indigo-400/20 to-violet-400/20 rounded-full animate-float delay-1200"></div>
+        {/* Skill Constellation */}
+        <div className="absolute top-16 right-16 w-1.5 h-1.5 bg-sky-300 rounded-full animate-twinkle delay-150 shadow-[0_0_12px_rgba(14,165,233,0.8)]"></div>
+        <div className="absolute bottom-20 left-28 w-2 h-2 bg-purple-300 rounded-full animate-twinkle delay-750 shadow-[0_0_14px_rgba(139,92,246,0.8)]"></div>
+        <div className="absolute top-1/3 right-1/4 w-1 h-1 bg-cyan-300 rounded-full animate-twinkle delay-450 shadow-[0_0_10px_rgba(6,182,212,0.7)]"></div>
+        <div className="absolute bottom-40 left-1/5 w-1.5 h-1.5 bg-indigo-300 rounded-full animate-twinkle delay-950 shadow-[0_0_12px_rgba(99,102,241,0.8)]"></div>
+        
+        {/* Orbiting Skills Particles */}
+        <div className="absolute top-1/4 left-1/6 w-3 h-3 bg-gradient-to-r from-cyan-400/30 to-blue-400/30 rounded-full animate-stardust delay-2000 blur-sm"></div>
+        <div className="absolute bottom-1/4 right-1/7 w-2.5 h-2.5 bg-gradient-to-r from-indigo-400/25 to-violet-400/25 rounded-full animate-stardust delay-1200 blur-sm"></div>
+        <div className="absolute top-2/3 left-1/3 w-2 h-2 bg-gradient-to-r from-purple-400/35 to-pink-400/35 rounded-full animate-stardust delay-3500"></div>
+        
+        {/* Skills Galaxy Core */}
+        <div className="absolute top-1/3 right-1/5 w-28 h-28 bg-gradient-conic from-cyan-400/15 via-blue-400/20 to-purple-400/15 rounded-full animate-galaxy blur-lg"></div>
+        
+        {/* Technical Nebula */}
+        <div className="absolute bottom-10 left-10 w-45 h-45 bg-gradient-radial from-indigo-400/10 via-purple-400/8 to-transparent rounded-full animate-nebula blur-2xl"></div>
       </div>
       
       <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
