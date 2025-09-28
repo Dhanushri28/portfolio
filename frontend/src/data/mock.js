@@ -80,7 +80,7 @@ export const portfolioData = {
   skills: {
     languages: ["C", "C++", "Python", "Java", "JavaScript", "Node.js"],
     webDevelopment: ["HTML", "CSS", "JavaScript", "MERN Stack", "REST APIs"],
-    databases: ["SQL", "MongoDB", "MySQL", "Database Design", "Query Optimization"],
+    databases: ["SQL", "MongoDB", "MySQL"],
     technical: ["Data Structures & Algorithms", "Computer Networks", "Operating Systems", "Machine Learning"]
   },
 
