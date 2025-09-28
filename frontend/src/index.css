@@ -74,44 +74,91 @@ code {
     }
 }
 
-/* Custom cosmic animations */
+/* Full Immersive Realistic Galaxy Effects */
 @keyframes float {
   0%, 100% { transform: translateY(0px) rotate(0deg); }
-  25% { transform: translateY(-8px) rotate(2deg); }
-  50% { transform: translateY(-15px) rotate(0deg); }
-  75% { transform: translateY(-8px) rotate(-2deg); }
+  25% { transform: translateY(-12px) rotate(3deg); }
+  50% { transform: translateY(-20px) rotate(0deg); }
+  75% { transform: translateY(-12px) rotate(-3deg); }
 }
 
 @keyframes glow {
-  0%, 100% { box-shadow: 0 0 20px rgba(59, 130, 246, 0.3); }
-  50% { box-shadow: 0 0 30px rgba(59, 130, 246, 0.6); }
+  0%, 100% { box-shadow: 0 0 20px rgba(59, 130, 246, 0.4), 0 0 40px rgba(139, 92, 246, 0.2); }
+  50% { box-shadow: 0 0 30px rgba(59, 130, 246, 0.7), 0 0 60px rgba(139, 92, 246, 0.4); }
 }
 
 @keyframes twinkle {
-  0%, 100% { opacity: 0.2; transform: scale(1); }
-  50% { opacity: 1; transform: scale(1.2); }
+  0%, 100% { opacity: 0.3; transform: scale(1) rotate(0deg); }
+  33% { opacity: 0.8; transform: scale(1.3) rotate(120deg); }
+  66% { opacity: 0.5; transform: scale(1.1) rotate(240deg); }
 }
 
 @keyframes nebula {
-  0%, 100% { transform: rotate(0deg) scale(1); }
-  33% { transform: rotate(120deg) scale(1.1); }
-  66% { transform: rotate(240deg) scale(0.9); }
+  0%, 100% { transform: rotate(0deg) scale(1); opacity: 0.3; }
+  33% { transform: rotate(120deg) scale(1.2); opacity: 0.6; }
+  66% { transform: rotate(240deg) scale(0.8); opacity: 0.4; }
+}
+
+@keyframes galaxyRotate {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes stardust {
+  0%, 100% { transform: translateX(-50px) translateY(-50px) scale(0.5); opacity: 0; }
+  50% { transform: translateX(50px) translateY(50px) scale(1); opacity: 1; }
+}
+
+@keyframes cosmicWave {
+  0%, 100% { transform: translateX(-100px) scale(1) rotate(0deg); opacity: 0.2; }
+  50% { transform: translateX(100px) scale(1.5) rotate(180deg); opacity: 0.6; }
+}
+
+@keyframes planetOrbit {
+  0% { transform: rotate(0deg) translateX(150px) rotate(0deg); }
+  100% { transform: rotate(360deg) translateX(150px) rotate(-360deg); }
+}
+
+@keyframes aurora {
+  0%, 100% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
 }
 
 .animate-float {
-  animation: float 8s ease-in-out infinite;
+  animation: float 10s ease-in-out infinite;
 }
 
 .animate-glow {
-  animation: glow 3s ease-in-out infinite;
+  animation: glow 4s ease-in-out infinite;
 }
 
 .animate-twinkle {
-  animation: twinkle 3s ease-in-out infinite;
+  animation: twinkle 4s ease-in-out infinite;
 }
 
 .animate-nebula {
-  animation: nebula 20s linear infinite;
+  animation: nebula 25s linear infinite;
+}
+
+.animate-galaxy {
+  animation: galaxyRotate 60s linear infinite;
+}
+
+.animate-stardust {
+  animation: stardust 12s ease-in-out infinite;
+}
+
+.animate-cosmic-wave {
+  animation: cosmicWave 15s ease-in-out infinite;
+}
+
+.animate-planet {
+  animation: planetOrbit 30s linear infinite;
+}
+
+.animate-aurora {
+  animation: aurora 8s ease-in-out infinite;
+  background-size: 400% 400%;
 }
 
 /* Radial gradient utility */
@@ -119,9 +166,65 @@ code {
   background: radial-gradient(circle, var(--tw-gradient-stops));
 }
 
+/* Conic gradient utility */
+.bg-gradient-conic {
+  background: conic-gradient(var(--tw-gradient-stops));
+}
+
+/* Galaxy overlay */
+.galaxy-overlay {
+  position: absolute;
+  inset: 0;
+  background: 
+    radial-gradient(ellipse at top, rgba(59, 130, 246, 0.1) 0%, transparent 50%),
+    radial-gradient(ellipse at bottom, rgba(139, 92, 246, 0.1) 0%, transparent 50%),
+    radial-gradient(ellipse at left, rgba(6, 182, 212, 0.05) 0%, transparent 50%),
+    radial-gradient(ellipse at right, rgba(168, 85, 247, 0.05) 0%, transparent 50%);
+}
+
 /* Smooth scrolling */
 html {
   scroll-behavior: smooth;
+}
+
+/* Star field effect */
+.stars {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.stars::before,
+.stars::after {
+  content: '';
+  position: absolute;
+  width: 2px;
+  height: 2px;
+  background: white;
+  border-radius: 50%;
+  box-shadow: 
+    25px 5px white, 45px 45px white, 65px 25px white, 85px 75px white,
+    125px 15px white, 145px 65px white, 165px 85px white, 185px 35px white,
+    225px 55px white, 245px 25px white, 265px 95px white, 285px 15px white,
+    325px 75px white, 345px 45px white, 365px 85px white, 385px 65px white,
+    425px 25px white, 445px 95px white, 465px 35px white, 485px 75px white,
+    525px 55px white, 545px 85px white, 565px 15px white, 585px 45px white;
+  animation: twinkle 3s linear infinite;
+}
+
+.stars::after {
+  width: 1px;
+  height: 1px;
+  box-shadow: 
+    35px 15px white, 55px 55px white, 75px 35px white, 95px 85px white,
+    135px 25px white, 155px 75px white, 175px 95px white, 195px 45px white,
+    235px 65px white, 255px 35px white, 275px 105px white, 295px 25px white,
+    335px 85px white, 355px 55px white, 375px 95px white, 395px 75px white,
+    435px 35px white, 455px 105px white, 475px 45px white, 495px 85px white,
+    535px 65px white, 555px 95px white, 575px 25px white, 595px 55px white;
 }
 
 
