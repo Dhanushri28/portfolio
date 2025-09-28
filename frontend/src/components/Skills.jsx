@@ -1,7 +1,7 @@
 import React from 'react';
 import { Card, CardContent, CardHeader, CardTitle } from './ui/card';
 import { Badge } from './ui/badge';
-import { Code, Database, Globe, Wrench } from 'lucide-react';
+import { Code, Database, Globe, Server } from 'lucide-react';
 import { portfolioData } from '../data/mock';
 
 const Skills = () => {
@@ -21,16 +21,16 @@ const Skills = () => {
       color: 'from-green-500 to-green-600'
     },
     {
+      title: 'DB & Query Languages',
+      icon: Server,
+      skills: skills.databases,
+      color: 'from-cyan-500 to-cyan-600'
+    },
+    {
       title: 'Technical Skills',
       icon: Database,
       skills: skills.technical,
       color: 'from-purple-500 to-purple-600'
-    },
-    {
-      title: 'Tools & Technologies',
-      icon: Wrench,
-      skills: skills.tools,
-      color: 'from-orange-500 to-orange-600'
     }
   ];
 
