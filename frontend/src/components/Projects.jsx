@@ -10,14 +10,29 @@ const Projects = () => {
 
   return (
     <section id="projects" className="py-20 bg-gray-900 relative overflow-hidden">
-      {/* Enhanced cosmic background */}
+      {/* Full Galaxy Immersion */}
       <div className="absolute inset-0">
-        <div className="absolute top-16 left-16 w-1 h-1 bg-cyan-200 rounded-full animate-twinkle delay-200"></div>
-        <div className="absolute top-32 right-32 w-0.5 h-0.5 bg-violet-200 rounded-full animate-twinkle delay-800"></div>
-        <div className="absolute bottom-24 left-1/4 w-0.5 h-0.5 bg-blue-200 rounded-full animate-twinkle delay-600"></div>
-        <div className="absolute bottom-40 right-20 w-1 h-1 bg-indigo-200 rounded-full animate-twinkle delay-300"></div>
-        <div className="absolute top-1/3 left-1/6 w-3 h-3 bg-gradient-to-r from-blue-400/15 to-cyan-400/15 rounded-full animate-float delay-2500"></div>
-        <div className="absolute bottom-1/4 right-1/5 w-2 h-2 bg-gradient-to-r from-purple-400/20 to-pink-400/20 rounded-full animate-float delay-3000"></div>
+        {/* Central Galaxy */}
+        <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-32 h-32 bg-gradient-conic from-blue-400/20 via-purple-400/25 to-indigo-400/20 rounded-full animate-galaxy blur-xl"></div>
+        
+        {/* Star Clusters */}
+        <div className="absolute top-20 left-20 w-2 h-2 bg-cyan-200 rounded-full animate-twinkle delay-200 shadow-[0_0_15px_rgba(6,182,212,0.9)]"></div>
+        <div className="absolute top-40 right-40 w-1.5 h-1.5 bg-violet-200 rounded-full animate-twinkle delay-800 shadow-[0_0_12px_rgba(139,92,246,0.8)]"></div>
+        <div className="absolute bottom-32 left-1/4 w-1 h-1 bg-blue-200 rounded-full animate-twinkle delay-600 shadow-[0_0_10px_rgba(59,130,246,0.8)]"></div>
+        <div className="absolute bottom-48 right-24 w-2 h-2 bg-indigo-200 rounded-full animate-twinkle delay-300 shadow-[0_0_14px_rgba(99,102,241,0.8)]"></div>
+        <div className="absolute top-60 left-1/6 w-1.5 h-1.5 bg-emerald-200 rounded-full animate-twinkle delay-1100 shadow-[0_0_12px_rgba(16,185,129,0.7)]"></div>
+        
+        {/* Floating Cosmic Debris */}
+        <div className="absolute top-1/4 left-1/5 w-4 h-4 bg-gradient-to-r from-blue-400/25 to-cyan-400/25 rounded-full animate-stardust delay-2500 blur-sm"></div>
+        <div className="absolute bottom-1/3 right-1/6 w-3 h-3 bg-gradient-to-r from-purple-400/30 to-pink-400/30 rounded-full animate-stardust delay-3000 blur-sm"></div>
+        <div className="absolute top-3/4 left-3/4 w-2 h-2 bg-gradient-to-r from-indigo-400/35 to-violet-400/35 rounded-full animate-stardust delay-4000"></div>
+        
+        {/* Nebula Formations */}
+        <div className="absolute top-10 right-10 w-50 h-50 bg-gradient-radial from-blue-400/12 via-purple-400/8 to-transparent rounded-full animate-nebula blur-3xl"></div>
+        <div className="absolute bottom-20 left-20 w-60 h-60 bg-gradient-radial from-cyan-400/10 via-indigo-400/12 to-transparent rounded-full animate-nebula blur-2xl" style={{ animationDelay: '-12s' }}></div>
+        
+        {/* Cosmic Waves */}
+        <div className="absolute inset-0 bg-gradient-to-r from-transparent via-purple-400/3 to-transparent animate-cosmic-wave"></div>
       </div>
       
       <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
