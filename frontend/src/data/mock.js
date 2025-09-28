@@ -73,7 +73,7 @@ export const portfolioData = {
       year: "2024",
       github: "https://github.com/Dhanushri28/movie_box_office_prediction.git",
       liveDemo: "",
-      image: "https://images.unsplash.com/photo-1489599849883-2bd4b2065d42?w=500&h=300&fit=crop"
+      image: "https://images.unsplash.com/photo-1440404653325-ab127d49abc1?w=500&h=300&fit=crop"
     }
   ],
 
