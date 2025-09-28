@@ -15,18 +15,29 @@ const Hero = () => {
 
   return (
     <section id="home" className="min-h-screen flex items-center justify-center relative overflow-hidden bg-gradient-to-b from-gray-900 via-gray-800 to-gray-900">
-      {/* Subtle Cosmic Background */}
+      {/* Balanced Cosmic Background */}
       <div className="absolute inset-0">
-        {/* Subtle stars */}
-        <div className="absolute top-20 left-10 w-1 h-1 bg-blue-200 rounded-full animate-pulse"></div>
-        <div className="absolute top-40 right-20 w-1 h-1 bg-purple-200 rounded-full animate-pulse delay-300"></div>
-        <div className="absolute top-60 left-1/4 w-0.5 h-0.5 bg-white rounded-full animate-pulse delay-500"></div>
-        <div className="absolute bottom-40 right-1/4 w-1 h-1 bg-blue-100 rounded-full animate-pulse delay-700"></div>
-        <div className="absolute bottom-60 left-16 w-0.5 h-0.5 bg-purple-100 rounded-full animate-pulse delay-1000"></div>
+        {/* More balanced stars constellation */}
+        <div className="absolute top-20 left-10 w-1 h-1 bg-blue-200 rounded-full animate-twinkle"></div>
+        <div className="absolute top-40 right-20 w-1 h-1 bg-purple-200 rounded-full animate-twinkle delay-300"></div>
+        <div className="absolute top-60 left-1/4 w-0.5 h-0.5 bg-white rounded-full animate-twinkle delay-500"></div>
+        <div className="absolute bottom-40 right-1/4 w-1 h-1 bg-blue-100 rounded-full animate-twinkle delay-700"></div>
+        <div className="absolute bottom-60 left-16 w-0.5 h-0.5 bg-purple-100 rounded-full animate-twinkle delay-1000"></div>
+        <div className="absolute top-32 right-1/3 w-0.5 h-0.5 bg-cyan-200 rounded-full animate-twinkle delay-200"></div>
+        <div className="absolute top-80 left-1/3 w-1 h-1 bg-indigo-200 rounded-full animate-twinkle delay-800"></div>
+        <div className="absolute bottom-32 left-1/2 w-0.5 h-0.5 bg-violet-200 rounded-full animate-twinkle delay-600"></div>
+        <div className="absolute top-48 right-16 w-0.5 h-0.5 bg-sky-200 rounded-full animate-twinkle delay-400"></div>
+        <div className="absolute bottom-20 right-1/3 w-1 h-1 bg-blue-300 rounded-full animate-twinkle delay-900"></div>
         
-        {/* Subtle gradients */}
-        <div className="absolute top-0 left-0 w-full h-full bg-gradient-to-br from-blue-900/10 to-transparent"></div>
-        <div className="absolute bottom-0 right-0 w-full h-full bg-gradient-to-tl from-purple-900/10 to-transparent"></div>
+        {/* Floating cosmic particles */}
+        <div className="absolute top-1/4 left-1/6 w-2 h-2 bg-gradient-to-r from-blue-400/30 to-purple-400/30 rounded-full animate-float delay-1000"></div>
+        <div className="absolute bottom-1/3 right-1/6 w-3 h-3 bg-gradient-to-r from-cyan-400/20 to-blue-400/20 rounded-full animate-float delay-2000"></div>
+        <div className="absolute top-1/3 right-1/4 w-1.5 h-1.5 bg-gradient-to-r from-purple-400/40 to-indigo-400/40 rounded-full animate-float delay-500"></div>
+        
+        {/* Enhanced cosmic gradients */}
+        <div className="absolute top-0 left-0 w-full h-full bg-gradient-to-br from-blue-900/15 to-transparent"></div>
+        <div className="absolute bottom-0 right-0 w-full h-full bg-gradient-to-tl from-purple-900/15 to-transparent"></div>
+        <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-gradient-radial from-cyan-400/5 to-transparent rounded-full"></div>
       </div>
 
       <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
