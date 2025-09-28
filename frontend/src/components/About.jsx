@@ -9,12 +9,23 @@ const About = () => {
 
   return (
     <section id="about" className="py-20 bg-gray-800/50 relative overflow-hidden">
-      {/* Cosmic background elements */}
+      {/* Immersive Galaxy Background */}
       <div className="absolute inset-0">
-        <div className="absolute top-10 right-10 w-1 h-1 bg-cyan-300 rounded-full animate-twinkle delay-100"></div>
-        <div className="absolute bottom-20 left-20 w-0.5 h-0.5 bg-purple-300 rounded-full animate-twinkle delay-700"></div>
-        <div className="absolute top-1/2 right-1/4 w-0.5 h-0.5 bg-blue-300 rounded-full animate-twinkle delay-400"></div>
-        <div className="absolute top-16 left-1/3 w-2 h-2 bg-gradient-to-r from-indigo-400/20 to-purple-400/20 rounded-full animate-float delay-1500"></div>
+        {/* Mini Galaxy */}
+        <div className="absolute top-20 right-20 w-24 h-24 bg-gradient-conic from-purple-400/15 via-blue-400/20 to-cyan-400/15 rounded-full animate-galaxy blur-lg"></div>
+        
+        {/* Enhanced Stars */}
+        <div className="absolute top-16 right-16 w-1.5 h-1.5 bg-cyan-300 rounded-full animate-twinkle delay-100 shadow-[0_0_10px_rgba(6,182,212,0.8)]"></div>
+        <div className="absolute bottom-24 left-24 w-1 h-1 bg-purple-300 rounded-full animate-twinkle delay-700 shadow-[0_0_8px_rgba(139,92,246,0.7)]"></div>
+        <div className="absolute top-1/2 right-1/4 w-2 h-2 bg-blue-300 rounded-full animate-twinkle delay-400 shadow-[0_0_12px_rgba(59,130,246,0.8)]"></div>
+        <div className="absolute bottom-32 left-1/3 w-1 h-1 bg-pink-300 rounded-full animate-twinkle delay-900 shadow-[0_0_10px_rgba(236,72,153,0.7)]"></div>
+        
+        {/* Stardust */}
+        <div className="absolute top-20 left-1/4 w-3 h-3 bg-gradient-to-r from-indigo-400/25 to-purple-400/25 rounded-full animate-stardust delay-2000 blur-sm"></div>
+        <div className="absolute bottom-40 right-1/5 w-2 h-2 bg-gradient-to-r from-cyan-400/30 to-teal-400/30 rounded-full animate-stardust delay-3500 blur-sm"></div>
+        
+        {/* Nebula */}
+        <div className="absolute bottom-10 left-10 w-40 h-40 bg-gradient-radial from-violet-400/8 via-purple-400/5 to-transparent rounded-full animate-nebula blur-2xl"></div>
       </div>
       
       <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
